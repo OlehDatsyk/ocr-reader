@@ -1,5 +1,9 @@
 # OCR Reader
 
+> **Live demo:** [ocr-reader-0qgi.onrender.com](https://ocr-reader-0qgi.onrender.com) · **Repository:** [OlehDatsyk/ocr-reader](https://github.com/OlehDatsyk/ocr-reader)
+>
+> Hosted on Render's free plan, so the first visit after a quiet spell can take up to a minute while the service wakes up.
+
 Enterprise-grade OCR (optical character recognition) built on FastAPI and the
 OpenAI Responses API vision models. Upload a photo, screenshot or scanned
 document and get back clean, accurate text - with structured output,
