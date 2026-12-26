@@ -40,7 +40,7 @@ class InvalidImageError(OCRReaderError):
 class FileTooLargeError(OCRReaderError):
     """Raised when an uploaded file exceeds the configured size limit."""
 
-    status_code = status.HTTP_413_REQUEST_ENTITY_TOO_LARGE
+    status_code = status.HTTP_413_CONTENT_TOO_LARGE
 
 
 class OpenAIConfigurationError(OCRReaderError):
