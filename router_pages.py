@@ -16,7 +16,6 @@ from fastapi.responses import HTMLResponse
 from fastapi.templating import Jinja2Templates
 
 from config import settings
-from schemas import OCRLanguage
 from utils import LANGUAGE_LABELS
 
 router = APIRouter(tags=["pages"])
